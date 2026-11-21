@@ -106,6 +106,7 @@ export const projects: Project[] = [
       '180+ tests with JUnit and Testcontainers against real PostgreSQL and Kafka; GitHub Actions builds Docker images; OpenAPI specs generate the React app’s TypeScript types.',
     ],
     metric: { value: '180+', label: 'tests' },
+    demo: 'https://ticket2h.github.io/landing/',
     repo: 'https://github.com/ticket2h',
   },
   {
