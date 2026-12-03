@@ -36,11 +36,11 @@ function Neofetch() {
    h.os  `
   const rows: [string, string][] = [
     ['OS', 'hoang.os 2026 (React Three Fiber kernel)'],
-    ['Role', `${profile.role} @ Stringee`],
+    ['Role', profile.role],
     ['Uptime', `${profile.years} years in production`],
-    ['Shell', 'Java · Spring Boot · TypeScript · PHP 8 · Laravel'],
+    ['Shell', 'Java · Spring Boot · TypeScript · React'],
     ['UI', 'momi-ui · Tailwind v4 · Radix'],
-    ['Tests', 'JUnit · Testcontainers · PHPUnit · 300+ frontend test files'],
+    ['Tests', 'JUnit · Testcontainers · 300+ frontend test files'],
     ['Pair', 'Claude Code + MCP'],
   ]
   return (
